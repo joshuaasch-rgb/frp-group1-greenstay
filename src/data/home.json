@@ -19,11 +19,12 @@
       "source": "Dolnicar et al., 2019"
     }
   ],
-  "acknowledgement": "This website was produced as part of the Flexible Research Project at Hanze University of Applied Sciences. Generative AI tools were used to support website building, language editing and structuring of the text. All sources were checked by the group, and the research design, analysis and conclusions are the responsibility of the group members.",
-  "abstractNote": "Working abstract, updated in week 7",
+  "acknowledgement": "This website and the report were produced for the Flexible Research Project at Hanze University of Applied Sciences. We used generative AI (Claude) to build the website, to draft and edit text, to calculate the survey statistics and to summarise the interviews. The group checked the content and is responsible for the research, the analysis and the conclusions.",
+  "abstractNote": "Survey with 49 guests, 3 interviews",
   "abstract": [
-    "Hotels in the Netherlands invest in sustainability initiatives that depend on their guests, such as towel and linen reuse, opt-out housekeeping and waste sorting. Participation often remains low. Travellers say sustainability matters to them, but this does not always show during a hotel stay, and messages that only appeal to environmental values have little effect.",
-    "This study looks at four factors that may explain guests' intention to take part: environmental concern, social norms, perceived convenience and perceived personal benefits. It builds on an extended Theory of Planned Behaviour. We will combine an online survey among guests who stayed in a Dutch hotel in the past 12 months with interviews with hotel professionals.",
-    "The goal is to give hotel managers evidence-based and implementable advice on communication, behavioural nudges and reward programmes, including an action plan, time plan and budget."
+    "Hotels in the Netherlands invest in sustainability measures that depend on their guests, such as towel reuse, skipping daily cleaning and waste sorting. Participation often remains low. This study looks at which factors are related to the intention of hotel guests to take part, and what hotels can do to increase it.",
+    "We tested four factors from an extended Theory of Planned Behaviour in a survey among 49 guests of Dutch hotels: environmental concern, social norms, perceived convenience and perceived personal benefits. Interviews with hotel professionals helped us to explain the results.",
+    "Guests are fairly positive about taking part (3.70 out of 5). Environmental concern, social norms and perceived convenience are related to their intention. Perceived convenience is the strongest factor and the only one that remains significant when all four are tested together. Rewards score high with guests, but we found no significant relationship with intention.",
+    "We recommend that hotels make skipping the clean the easiest choice, explain it at check-in and in the room, add a true message about other guests, and test rewards per guest type. The sample is small and not random, so the results cannot be generalised to all hotel guests."
   ]
 }

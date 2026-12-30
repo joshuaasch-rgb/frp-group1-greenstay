@@ -3,16 +3,73 @@ title: Findings
 number: 4
 order: 4
 lead: The results of the guest survey and the interviews with hotel professionals.
-status: coming-later
-statusLabel: Coming later in the project
 photo: greenWall
-toc: false
 ---
 
-<ComingLater items={[
-  'Descriptive statistics table (means and standard deviations)',
-  'Results of H1–H4, with t/F values, degrees of freedom and p values',
-  'Comparisons between guest groups (gender, age group, travel purpose)',
-  'The conceptual model repeated with the results',
-  'Interview themes, illustrated with quotes',
-]} />
+## 4.1 Descriptive results
+
+Guests are fairly positive about taking part. Their average intention is 3.70 out of 5 (SD = 0.71), which is significantly above the neutral midpoint of 3, t(48) = 6.90, p &lt; .001. Table 5 shows that perceived personal benefits received the highest score and social norms the lowest.
+
+| Variable | Total (49) | Female (20) | Male (29) | 18–24 (29) | 25–34 (13) | 35+ (7) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Environmental concern | 3.71 (0.77) | 3.92 (0.59) | 3.56 (0.85) | 3.82 (0.88) | 3.64 (0.54) | 3.38 (0.56) |
+| Social norms | 3.48 (0.70) | 3.52 (0.50) | 3.46 (0.82) | 3.52 (0.77) | 3.36 (0.66) | 3.57 (0.46) |
+| Perceived convenience | 3.67 (0.69) | 3.73 (0.66) | 3.62 (0.72) | 3.68 (0.64) | 3.62 (0.86) | 3.71 (0.65) |
+| Personal benefits | 3.99 (0.69) | 4.02 (0.51) | 3.97 (0.80) | 3.97 (0.78) | 4.08 (0.51) | 3.90 (0.66) |
+| Intention | 3.70 (0.71) | 3.88 (0.62) | 3.57 (0.75) | 3.66 (0.72) | 3.72 (0.73) | 3.86 (0.72) |
+
+*Table 5. Means and standard deviations, M (SD).*
+
+In total, 47 of the 49 respondents (96%) said they took part in at least one measure. Figure 5 shows their main reasons. Ease was mentioned twice as often as protecting the environment. The two guests who did not take part said that they pay for full service, that the measures mainly save the hotel money, that it was unclear how to take part and that it makes the stay less comfortable.
+
+<BarChart id="reasons" figure="5" />
+
+## 4.2 Hypothesis tests
+
+| Hypothesis | r | p | Result |
+| --- | --- | --- | --- |
+| H1 Environmental concern → intention | .44 | .001 | Supported |
+| H2 Social norms → intention | .47 | &lt; .001 | Supported |
+| H3 Perceived convenience → intention | .63 | &lt; .001 | Supported, strongest |
+| H4 Perceived personal benefits → intention | .20 | .160 | Not supported |
+
+*Table 6. Pearson correlations with intention to participate (n = 49).*
+
+The regression model explains 43% of the variance in intention, F(4, 44) = 8.38, p &lt; .001, adjusted R² = .38. When the four factors are tested together, only perceived convenience remains a significant predictor (Table 7). Environmental concern and social norms are related to intention on their own, but they add no significant explanation once convenience is included.
+
+| Predictor | B | SE | Beta | t | p |
+| --- | --- | --- | --- | --- | --- |
+| Environmental concern | −0.07 | 0.17 | −.07 | −0.38 | .707 |
+| Social norms | 0.24 | 0.17 | .23 | 1.44 | .158 |
+| Perceived convenience | 0.56 | 0.15 | .55 | 3.79 | &lt; .001 |
+| Personal benefits | 0.04 | 0.13 | .04 | 0.30 | .763 |
+
+*Table 7. Multiple linear regression on intention to participate.*
+
+<ConceptualModel figure="6" results />
+
+## 4.3 Differences between guest groups
+
+Women report a slightly higher intention (M = 3.88, SD = 0.62) than men (M = 3.57, SD = 0.75), but the difference is not significant, t(47) = 1.51, p = .137. H5 is not supported. The three age groups do not differ significantly either, F(2, 46) = 0.23, p = .799, so H6 is not supported. Levene's test was not significant for gender (p = .149) or age (p = .999), so equal variances can be assumed.
+
+An extra check showed no significant difference between nationalities, F(3, 45) = 0.81, p = .493. We did not test travel purpose, because only six respondents travelled purely for business. The groups are small, so a real difference could have been missed.
+
+## 4.4 Interview results
+
+| Theme | Hotel A | Hotel B | Hotel C |
+| --- | --- | --- | --- |
+| Participation varies | Some guests reuse towels and skip housekeeping, others prefer full daily service. | Sees differences between nationalities. | Regular guests join in most, because the hotel is "like their home". Guests on a short stay want the hotel experience. |
+| Partial participation | Finds our results realistic, but "actual behaviour does not always reflect their intentions". | No clear answer. | Most guests hang up their towels but still want the room cleaned: "one of the procedures, but not everything". |
+| Ease and information | Make it "simple and convenient" and explain it at check-in and in the room. | Information and a door hanger in the room work best. | Towel reuse is used most because it is "the simplest way". Otherwise people think it is "too much hassle". |
+| Social norm message | Good idea, but "the statistics should always be accurate". | Good idea, already uses one without a percentage. Warns about greenwashing. | "Group pressure is always good." Expects it to work better than the current card. |
+| Rewards | A free drink or loyalty points could work at low cost. | Gives no rewards. Donates a tree per skipped clean. | Used drink vouchers before and saw them as the better incentive. Now donates €5 per skipped clean. Business guests do not care about a free drink, because their company pays. |
+| Savings per skipped clean | Staff time, water, electricity and products. No figures. | A few euros per room. | About €16: €12 for the external cleaning company and €4 for linen. Would give back half at most. |
+| Limits | Full service is part of what guests pay for. | Guests should feel comfortable and not be pushed. | Cleaning only on request would save the most, but needs a strong incentive and may be hard for guests who pay for luxury. |
+
+*Table 8. Themes from the interviews.*
+
+The interviews support the main survey result. Hotels A and C say directly that taking part has to be simple, and Hotel C sees that the easiest measure, towel reuse, is also used the most. This also refines our finding that 96% of respondents took part in at least one measure: according to Hotel C, many guests join in with the towels but still want their room cleaned.
+
+All three hotels like the idea of a social norm message. Hotels A and B add that the number has to be true. The hotels disagree on rewards. Hotel C has tried both forms and found that a drink motivates guests more, although a donation can be a better fit for business guests. The savings also differ: a hotel that pays an external company per cleaned room saves much more than a small hotel with its own staff.
+
+Hotel C raised one point that was not in our survey. Large business clients ask in their contracts for proof of sustainability, such as a Green Key certificate. According to the manager, small companies and leisure guests hardly look at this when they choose a hotel.

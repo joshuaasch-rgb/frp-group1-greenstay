@@ -37,7 +37,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
             ]}>{statusLabel}</span>
           )}
         </p>
-        <h1 class="mt-5 flex items-baseline gap-4 text-[2.6rem] leading-[1.05] sm:text-5xl lg:text-6xl">
+        <h1 class="mt-5 flex items-baseline gap-3 text-[clamp(1.6rem,8.6vw,2.6rem)] leading-[1.05] sm:gap-4 sm:text-5xl lg:text-6xl">
           {number !== undefined && <span class="font-serif text-brass-500" aria-hidden="true">{number}.</span>}
           <span>{title}</span>
         </h1>
